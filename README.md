@@ -110,6 +110,3 @@ serverless deploy
 | Inventory  | GET    | /stock/:id | Check stock        |
 | Discount   | POST   | /apply     | Apply coupon code  |
 
-## Coupon Codes
-- `NEWYEAR` → 20% off
-- `SAVE10`  → 10% off
