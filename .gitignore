@@ -1,0 +1,35 @@
+# Node / React
+node_modules/
+build/
+.env
+.env.local
+.env.*.local
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+dist/
+*.egg-info/
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Kubernetes / secrets
+*.kubeconfig
+secrets.yaml
